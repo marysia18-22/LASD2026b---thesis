@@ -16,17 +16,17 @@ export default async function handler(req, res) {
     return res.status(401).json({ error: 'Unauthorized' })
   }
 
-  const edition = loadEdition()
-  if (!edition.certificate?.enabled) {
-    return res.status(503).json({ error: 'Certificate generation is disabled' })
-  }
-
-  const [member] = loadCommitteeMembers()
-  if (!member) {
-    return res.status(404).json({ error: 'No committee members found' })
-  }
-
   try {
+    const edition = loadEdition()
+    if (!edition.certificate?.enabled) {
+      return res.status(503).json({ error: 'Certificate generation is disabled' })
+    }
+
+    const [member] = loadCommitteeMembers()
+    if (!member) {
+      return res.status(404).json({ error: 'No committee members found' })
+    }
+
     const orientation = req.body?.orientation === 'landscape' ? 'landscape' : 'portrait'
     const pdf = await renderCertificatePdf(member, edition, orientation)
     res.setHeader('Content-Type', 'application/pdf')

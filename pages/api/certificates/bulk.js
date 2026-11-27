@@ -25,17 +25,17 @@ export default async function handler(req, res) {
     return res.status(401).json({ error: 'Unauthorized' })
   }
 
-  const edition = loadEdition()
-  if (!edition.certificate?.enabled) {
-    return res.status(503).json({ error: 'Certificate generation is disabled' })
-  }
-
-  const members = loadCommitteeMembers()
-  if (members.length === 0) {
-    return res.status(404).json({ error: 'No committee members found' })
-  }
-
   try {
+    const edition = loadEdition()
+    if (!edition.certificate?.enabled) {
+      return res.status(503).json({ error: 'Certificate generation is disabled' })
+    }
+
+    const members = loadCommitteeMembers()
+    if (members.length === 0) {
+      return res.status(404).json({ error: 'No committee members found' })
+    }
+
     const zip = new JSZip()
     const orientation = req.body?.orientation === 'landscape' ? 'landscape' : 'portrait'
 
