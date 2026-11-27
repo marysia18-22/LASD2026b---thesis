@@ -3,7 +3,7 @@ const path = require('path')
 const { Cite } = require('@citation-js/core')
 require('@citation-js/plugin-bibtex')
 
-const outputPath = path.join(__dirname, '..', 'public', 'lasd-publications.bib')
+const outputPath = path.join(__dirname, '..', 'data', 'lasd-publications.bib')
 const standaloneDblpExports = {
   2021: 'https://dblp.org/search/publ/bibtex/?q=toc%3Adb%2Fconf%2Flasd%2Flasd2021.bht%3A'
 }

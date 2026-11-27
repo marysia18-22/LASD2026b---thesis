@@ -20,7 +20,7 @@ const Publications = () => {
   const [query, setQuery] = useState('')
 
   useEffect(() => {
-    fetch('/lasd-publications.bib')
+    fetch('/api/publications')
       .then((response) => response.text())
       .then((bibtex) => setEntries(new Cite(bibtex).data))
       .catch(() => setEntries([]))

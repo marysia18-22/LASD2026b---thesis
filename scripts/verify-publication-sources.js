@@ -3,7 +3,7 @@ const path = require('path')
 const { Cite } = require('@citation-js/core')
 require('@citation-js/plugin-bibtex')
 
-const catalogPath = path.join(__dirname, '..', 'public', 'lasd-publications.bib')
+const catalogPath = path.join(__dirname, '..', 'data', 'lasd-publications.bib')
 const referencePath = path.join(__dirname, 'publication-author-reference.json')
 const catalog = new Cite(fs.readFileSync(catalogPath, 'utf8')).data
 const reference = JSON.parse(fs.readFileSync(referencePath, 'utf8'))
