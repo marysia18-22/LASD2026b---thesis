@@ -1,0 +1,906 @@
+{
+  "description": "Expected author spellings for catalog records; each record source link remains in the BibTeX catalog.",
+  "records": [
+    {
+      "id": "ruckborn2025dualtrack",
+      "authors": [
+        "Henning Rückborn",
+        "Eva-Maria Schön"
+      ]
+    },
+    {
+      "id": "czyzewski2025technicaldebt",
+      "authors": [
+        "Adam Czyżewski",
+        "Aneta Poniszewska-Maranda"
+      ]
+    },
+    {
+      "id": "utz2025digitaltwins",
+      "authors": [
+        "Wilfrid Utz",
+        "Iulia Vaidian"
+      ]
+    },
+    {
+      "id": "ostrowski2025hci",
+      "authors": [
+        "Slawomir Ostrowski"
+      ]
+    },
+    {
+      "id": "muszynska2025communication",
+      "authors": [
+        "Karolina Muszyńska",
+        "Susanne Marx"
+      ]
+    },
+    {
+      "id": "stamenkovic2025codegen",
+      "authors": [
+        "Filip Stamenković",
+        "Jelica Stanojević",
+        "Dejan Simić"
+      ]
+    },
+    {
+      "id": "soltysikpiorunkiewicz2025projectmanagement",
+      "authors": [
+        "Anna Sołtysik-Piorunkiewicz",
+        "Witold Chmielarz",
+        "Angela Fajsi",
+        "Slobodan Moraca"
+      ]
+    },
+    {
+      "id": "marek2025drawing",
+      "authors": [
+        "Krzysztof Marek",
+        "Kamila Martyniuk-Sienkiewicz"
+      ]
+    },
+    {
+      "id": "bissinger2025remote",
+      "authors": [
+        "Bärbel Bissinger",
+        "Michael Fellmann",
+        "Hauke Pruss",
+        "Nikolas Rödel"
+      ]
+    },
+    {
+      "id": "staegemann2025chatgpt",
+      "authors": [
+        "Daniel Staegemann",
+        "Mariia Rizun",
+        "Christian Haertel",
+        "Matthias Pohl",
+        "Christian Daase",
+        "Klaus Turowski"
+      ]
+    },
+    {
+      "id": "kucharski2025mindset",
+      "authors": [
+        "Maciej Kucharski",
+        "Wioleta Kucharska",
+        "Jari Jussila"
+      ]
+    },
+    {
+      "id": "chako2025integrating",
+      "authors": [
+        "Joseph Puthenpurackal Chakko",
+        "Tim Huygh",
+        "Steven De Haes"
+      ]
+    },
+    {
+      "id": "kubiaczyk2025nonfunctional",
+      "authors": [
+        "Dominik Kubiaczyk",
+        "Aleksander Jarzębowicz"
+      ]
+    },
+    {
+      "id": "gustavsson2025processdebt",
+      "authors": [
+        "Tomas Gustavsson",
+        "Muhammad Ovais Ahmad",
+        "Hina Saeeda"
+      ]
+    },
+    {
+      "id": "moalagh2025user",
+      "authors": [
+        "Morteza Moalagh",
+        "Vegard Svesengen",
+        "Babak A. Farshchian",
+        "Marius Mikalsen"
+      ]
+    },
+    {
+      "id": "chabik2024workhome",
+      "authors": [
+        "Jakub Chabik"
+      ]
+    },
+    {
+      "id": "cychnerski2024relevance",
+      "authors": [
+        "Jan Cychnerski",
+        "Tomasz Dziubich"
+      ]
+    },
+    {
+      "id": "gustavsson2024instrument",
+      "authors": [
+        "Tomas Gustavsson",
+        "Muhammad Ovais Ahmad",
+        "Hina Saeeda"
+      ]
+    },
+    {
+      "id": "sikorski2024generative",
+      "authors": [
+        "Marcin Sikorski"
+      ]
+    },
+    {
+      "id": "kwiatkowski2024businessanalyst",
+      "authors": [
+        "Mateusz Kwiatkowski",
+        "Aleksander Jarzębowicz"
+      ]
+    },
+    {
+      "id": "auksztol2024processmanagement",
+      "authors": [
+        "Jerzy Auksztol"
+      ]
+    },
+    {
+      "id": "ahmad2024sustainability",
+      "authors": [
+        "Muhammad Ovais Ahmad",
+        "Tomas Gustavsson"
+      ]
+    },
+    {
+      "id": "ng2024feedback",
+      "authors": [
+        "Yen Ying Ng",
+        "Bartosz Leśniewski",
+        "Krzysztof Marek",
+        "Michael Neumann",
+        "Jacek Trzesicki"
+      ]
+    },
+    {
+      "id": "sycz2024wastage",
+      "authors": [
+        "Piotr Sycz",
+        "Elżbieta Wojnicka-Sycz"
+      ]
+    },
+    {
+      "id": "DBLP:conf/sac/BuchalcevovaH24",
+      "authors": [
+        "Alena Buchalcevová",
+        "Jakub Hermanek"
+      ]
+    },
+    {
+      "id": "DBLP:conf/sac/AhmadA24",
+      "authors": [
+        "Muhammad Ovais Ahmad",
+        "Osama Al-Baik"
+      ]
+    },
+    {
+      "id": "DBLP:conf/sac/SenapathiS24",
+      "authors": [
+        "Mali Senapathi",
+        "Diane E. Strode"
+      ]
+    },
+    {
+      "id": "DBLP:conf/sac/WelschBMN24",
+      "authors": [
+        "Daniel Welsch",
+        "Luisa Burk",
+        "David Mötefindt",
+        "Michael Neumann"
+      ]
+    },
+    {
+      "id": "DBLP:conf/sac/ArchelaMG24",
+      "authors": [
+        "Gisela M. Q. M. Archela",
+        "Ana C. V. de Melo",
+        "Vagner Luiz Gava"
+      ]
+    },
+    {
+      "id": "DBLP:conf/sac/CaglayanO24",
+      "authors": [
+        "Dilek Çağlayan",
+        "Özden Özcan-Top"
+      ]
+    },
+    {
+      "id": "DBLP:conf/sac/LarreaSS24",
+      "authors": [
+        "Vivian Larrea",
+        "Milene Selbach Silveira",
+        "Tiago Silva da Silva"
+      ]
+    },
+    {
+      "id": "DBLP:conf/sac/GodboleySGK24",
+      "authors": [
+        "Sangharatna Godboley",
+        "Bikash Singha",
+        "Monika Rani Golla",
+        "P. Radha Krishna"
+      ]
+    },
+    {
+      "id": "DBLP:conf/sac/NgK24",
+      "authors": [
+        "Yen Ying Ng",
+        "Ryszard Kuduk"
+      ]
+    },
+    {
+      "id": "JarzebowiczPolocka2017",
+      "authors": [
+        "Aleksander Jarzębowicz",
+        "Katarzyna Połocka"
+      ]
+    },
+    {
+      "id": "MarkowskiPrzybylek2017",
+      "authors": [
+        "Paweł Markowski",
+        "Michał Przybyłek"
+      ]
+    },
+    {
+      "id": "Plebanek2017",
+      "authors": [
+        "Stanisław Plebanek"
+      ]
+    },
+    {
+      "id": "PoniszewskaMarandaWlodarski2017",
+      "authors": [
+        "Aneta Poniszewska-Maranda",
+        "Rafał Włodarski"
+      ]
+    },
+    {
+      "id": "PrzybylekKotecka2017",
+      "authors": [
+        "Adam Przybyłek",
+        "Dagmara Kotecka"
+      ]
+    },
+    {
+      "id": "WeichbrothBrodnicki2017",
+      "authors": [
+        "Paweł Weichbroth",
+        "Kamil Brodnicki"
+      ]
+    },
+    {
+      "id": "WerewkaSpiechowicz2017",
+      "authors": [
+        "Jan Werewka",
+        "Anna Spiechowicz"
+      ]
+    },
+    {
+      "id": "AhmadEtAl2018",
+      "authors": [
+        "Muhammad Ovais Ahmad",
+        "Valentina Lenarduzzi",
+        "Markku Oivo",
+        "Davide Taibi"
+      ]
+    },
+    {
+      "id": "EssebaaChantit2018",
+      "authors": [
+        "Imane Essebaa",
+        "Salima Chantit"
+      ]
+    },
+    {
+      "id": "HansloMnkandla2018",
+      "authors": [
+        "Ridewaan Hanslo",
+        "Ernest Mnkandla"
+      ]
+    },
+    {
+      "id": "JarzebowiczSlesinski2018",
+      "authors": [
+        "Aleksander Jarzębowicz",
+        "Wojciech Ślesiński"
+      ]
+    },
+    {
+      "id": "KissRossi2018",
+      "authors": [
+        "Filip Kišš",
+        "Bruno Rossi"
+      ]
+    },
+    {
+      "id": "MilerKajdy2018",
+      "authors": [
+        "Jakub Miler",
+        "Kamil Kajdy"
+      ]
+    },
+    {
+      "id": "Redlarski2018",
+      "authors": [
+        "Krzysztof Redlarski"
+      ]
+    },
+    {
+      "id": "SpringerMiler2018",
+      "authors": [
+        "Olga Springer",
+        "Jakub Miler"
+      ]
+    },
+    {
+      "id": "MoralesTrujilloEtAl2018",
+      "authors": [
+        "Miguel Ehécatl Morales-Trujillo",
+        "Gabriel Alberto García-Mireles",
+        "Polina Maslova"
+      ]
+    },
+    {
+      "id": "AhmadRaulamoJurvanen2019",
+      "authors": [
+        "Muhammad Ovais Ahmad",
+        "Päivi Raulamo-Jurvanen"
+      ]
+    },
+    {
+      "id": "HansloEtAl2019",
+      "authors": [
+        "Ridewaan Hanslo",
+        "Ernest Mnkandla",
+        "Anwar Vahed"
+      ]
+    },
+    {
+      "id": "Ilyes2019",
+      "authors": [
+        "Enikő Ilyés"
+      ]
+    },
+    {
+      "id": "MarnerEtAl2019",
+      "authors": [
+        "Kristina Marner",
+        "Sven Theobald",
+        "Stefan Wagner"
+      ]
+    },
+    {
+      "id": "MilerGaida2019",
+      "authors": [
+        "Jakub Miler",
+        "Paulina Gaida"
+      ]
+    },
+    {
+      "id": "PothKottkeRiel2019",
+      "authors": [
+        "Alexander Poth",
+        "Mario Kottke",
+        "Andreas Riel"
+      ]
+    },
+    {
+      "id": "MoralesTrujilloGarciaMireles2019",
+      "authors": [
+        "Miguel Ehécatl Morales Trujillo",
+        "Gabriel Alberto García Mireles"
+      ]
+    },
+    {
+      "id": "WawrykNg2019",
+      "authors": [
+        "Maciej Wawryk",
+        "Yen Ying Ng"
+      ]
+    },
+    {
+      "id": "LukasiewiczCyganska2019",
+      "authors": [
+        "Katarzyna Łukasiewicz",
+        "Sara Cygańska"
+      ]
+    },
+    {
+      "id": "PothKottkeRielLNBIP2019",
+      "authors": [
+        "Alexander Poth",
+        "Mario Kottke",
+        "Andreas Riel"
+      ]
+    },
+    {
+      "id": "MarnerTheobaldWagner2019",
+      "authors": [
+        "Kristina Marner",
+        "Sven Theobald",
+        "Stefan Wagner"
+      ]
+    },
+    {
+      "id": "MilerGaidaLNBIP2019",
+      "authors": [
+        "Jakub Miler",
+        "Paulina Gaida"
+      ]
+    },
+    {
+      "id": "LukasiewiczCyganskaLNBIP2019",
+      "authors": [
+        "Katarzyna Łukasiewicz",
+        "Sara Cygańska"
+      ]
+    },
+    {
+      "id": "HansloVahedMnkandla2019",
+      "authors": [
+        "Ridewaan Hanslo",
+        "Anwar Vahed",
+        "Ernest Mnkandla"
+      ]
+    },
+    {
+      "id": "AhmadRaulamoJurvanenLNBIP2019",
+      "authors": [
+        "Muhammad Ovais Ahmad",
+        "Päivi Raulamo-Jurvanen"
+      ]
+    },
+    {
+      "id": "NgSkrodzkiWawryk2019",
+      "authors": [
+        "Yen Ying Ng",
+        "Jędrzej Skrodzki",
+        "Maciej Wawryk"
+      ]
+    },
+    {
+      "id": "HansloTanner2020",
+      "authors": [
+        "Ridewaan Hanslo",
+        "Maureen Tanner"
+      ]
+    },
+    {
+      "id": "NgMich2020",
+      "authors": [
+        "Yen Ying Ng",
+        "Dominik Mich"
+      ]
+    },
+    {
+      "id": "OzkanEtAl2020",
+      "authors": [
+        "Necmettin Özkan",
+        "Ayça Tarhan",
+        "Burak Gören",
+        "İsmail Filiz",
+        "Enis Özer"
+      ]
+    },
+    {
+      "id": "OzkanGokOzdenizciKose2020",
+      "authors": [
+        "Necmettin Özkan",
+        "Mehmet Şahin Gök",
+        "Büşra Özdenizci Köse"
+      ]
+    },
+    {
+      "id": "PothKottkeRiel2020",
+      "authors": [
+        "Alexander Poth",
+        "Mario Kottke",
+        "Andreas Riel"
+      ]
+    },
+    {
+      "id": "TodorovicEtAl2020",
+      "authors": [
+        "Nikola Todorović",
+        "Marko Vještica",
+        "Vladimir Dimitrieski",
+        "Miroslav Zarić",
+        "Nenad Todorović",
+        "Ivan Luković"
+      ]
+    },
+    {
+      "id": "Borg2022",
+      "authors": [
+        "Markus Borg"
+      ]
+    },
+    {
+      "id": "Neumann2022",
+      "authors": [
+        "Michael Neumann"
+      ]
+    },
+    {
+      "id": "OzkanEtAl2022",
+      "authors": [
+        "Necmettin Özkan",
+        "Oya Erdil",
+        "Mehmet Şahin Gök"
+      ]
+    },
+    {
+      "id": "ToppEtAl2022",
+      "authors": [
+        "Julia Topp",
+        "Jan Hendrik Hille",
+        "Michael Neumann",
+        "David Mötefindt"
+      ]
+    },
+    {
+      "id": "GelmisEtAl2022",
+      "authors": [
+        "Ayşegül Gelmiş",
+        "Necmettin Özkan",
+        "Ali J. Ahmad",
+        "Mehmet Güray Güler"
+      ]
+    },
+    {
+      "id": "PothNunweiler2022",
+      "authors": [
+        "Alexander Poth",
+        "Elisabeth Nunweiler"
+      ]
+    },
+    {
+      "id": "VahdatiRamsin2022",
+      "authors": [
+        "Adel Vahdati",
+        "Raman Ramsin"
+      ]
+    },
+    {
+      "id": "SandeepEtAl2022",
+      "authors": [
+        "R. C. Sandeep",
+        "Mary Sánchez-Gordón",
+        "Ricardo Colomo-Palacios",
+        "Monica Kristiansen"
+      ]
+    },
+    {
+      "id": "GodboleyMohapatra2022",
+      "authors": [
+        "Sangharatna Godboley",
+        "Durga Prasad Mohapatra"
+      ]
+    },
+    {
+      "id": "BarisalEtAl2022",
+      "authors": [
+        "Swadhin Kumar Barisal",
+        "Arpita Dutta",
+        "Sangharatna Godboley",
+        "Bibhudatta Sahoo",
+        "Durga Prasad Mohapatra"
+      ]
+    },
+    {
+      "id": "Dutta2022",
+      "authors": [
+        "Arpita Dutta"
+      ]
+    },
+    {
+      "id": "ButtEtAl2022",
+      "authors": [
+        "Shariq Aziz Butt",
+        "G. Piñeres-Espitia",
+        "Paola Ariza-Colpas",
+        "Muhammad Imran Tariq"
+      ]
+    },
+    {
+      "id": "GodboleyEtAl2023",
+      "authors": [
+        "Sangharatna Godboley",
+        "Debasish Dalei",
+        "Ravichandra Sadam",
+        "Durga Prasad Mohapatra"
+      ]
+    },
+    {
+      "id": "nasir2023nonfunctional",
+      "authors": [
+        "Shahraz Nasir",
+        "Eduardo Guerra",
+        "Luciana A. M. Zaina",
+        "Jorge Melegati"
+      ]
+    },
+    {
+      "id": "saeeda2023large",
+      "authors": [
+        "Hina Saeeda",
+        "Muhammad Ovais Ahmad",
+        "Tomas Gustavsson"
+      ]
+    },
+    {
+      "id": "kuchel2023culture",
+      "authors": [
+        "Thorben Kuchel",
+        "Michael Neumann",
+        "Philipp Diebold",
+        "Eva-Maria Schön"
+      ]
+    },
+    {
+      "id": "DBLP:conf/lasd/JarzebowiczW21",
+      "authors": [
+        "Aleksander Jarzębowicz",
+        "Paweł Weichbroth"
+      ]
+    },
+    {
+      "id": "DBLP:conf/lasd/ChakkoHH21",
+      "authors": [
+        "Joseph Puthenpurackal Chakko",
+        "Tim Huygh",
+        "Steven De Haes"
+      ]
+    },
+    {
+      "id": "DBLP:conf/lasd/ButtMAH21",
+      "authors": [
+        "Shariq Aziz Butt",
+        "Sanjay Misra",
+        "Muhammad Waqas Anjum",
+        "Syed Areeb Hassan"
+      ]
+    },
+    {
+      "id": "DBLP:conf/lasd/SosnowskiBN21",
+      "authors": [
+        "Michał Sosnowski",
+        "Michał Bereza",
+        "Yen Ying Ng"
+      ]
+    },
+    {
+      "id": "DBLP:conf/lasd/MatthiesD21",
+      "authors": [
+        "Christoph Matthies",
+        "Franziska Dobrigkeit"
+      ]
+    },
+    {
+      "id": "DBLP:conf/lasd/Griffin21",
+      "authors": [
+        "Leigh Griffin"
+      ]
+    },
+    {
+      "id": "DBLP:conf/lasd/DuttaG21",
+      "authors": [
+        "Arpita Dutta",
+        "Sangharatna Godboley"
+      ]
+    },
+    {
+      "id": "DBLP:conf/lasd/Misra21",
+      "authors": [
+        "Sanjay Misra"
+      ]
+    },
+    {
+      "id": "DBLP:conf/lasd/TrieflingerMSBE21",
+      "authors": [
+        "Stefan Trieflinger",
+        "Jürgen Münch",
+        "Jan Schneider",
+        "Emre Boğazköy",
+        "Patrick Eißler",
+        "Bastian Roling",
+        "Dominic Lang"
+      ]
+    },
+    {
+      "id": "DBLP:conf/lasd/WinskaKD21",
+      "authors": [
+        "Ewelina Wińska",
+        "Estera Kot",
+        "Włodzimierz Dąbrowski"
+      ]
+    },
+    {
+      "id": "DBLP:conf/lasd/NeumannBLB21",
+      "authors": [
+        "Michael Neumann",
+        "Yevgen Bogdanov",
+        "Martin Lier",
+        "Lars Baumann"
+      ]
+    },
+    {
+      "id": "DBLP:conf/lasd/MarekWD21",
+      "authors": [
+        "Krzysztof Marek",
+        "Ewelina Wińska",
+        "Włodzimierz Dąbrowski"
+      ]
+    },
+    {
+      "id": "DBLP:conf/lasd/AksekiliS21",
+      "authors": [
+        "Aslı Yüksel Aksekili",
+        "Christoph Johann Stettina"
+      ]
+    },
+    {
+      "id": "HankiewiczHankiewicz2026",
+      "authors": [
+        "Krzysztof Hankiewicz",
+        "Piotr Hankiewicz"
+      ]
+    },
+    {
+      "id": "SaeedaAbraham2026",
+      "authors": [
+        "Hina Saeeda",
+        "Soniya Abraham"
+      ]
+    },
+    {
+      "id": "KucharskiEtAl2026",
+      "authors": [
+        "Maciej Kucharski",
+        "Jari Jussila",
+        "Wioleta Kucharska"
+      ]
+    },
+    {
+      "id": "Maslankowski2026",
+      "authors": [
+        "Jacek Maślankowski"
+      ]
+    },
+    {
+      "id": "GustavssonJohansson2026",
+      "authors": [
+        "Tomas Gustavsson",
+        "John Johansson"
+      ]
+    },
+    {
+      "id": "Ostrowski2026",
+      "authors": [
+        "Sławomir Ostrowski"
+      ]
+    },
+    {
+      "id": "Chakko2026",
+      "authors": [
+        "Joseph Puthenpurackal Chakko"
+      ]
+    },
+    {
+      "id": "HavstormEtAl2026",
+      "authors": [
+        "Tanja Elina Havstorm",
+        "Denis Cesko",
+        "Mursel Mohammad Naim",
+        "Fatima Touray"
+      ]
+    },
+    {
+      "id": "LuczakEtAl2026",
+      "authors": [
+        "Kamila Łuczak",
+        "Urszula Domagała",
+        "Katarzyna Renik",
+        "Anna Nowacka"
+      ]
+    },
+    {
+      "id": "JankowskiEtAl2026",
+      "authors": [
+        "Rafał Jankowski",
+        "Aleksandra Boruczkowska",
+        "Bartosz Bartczak",
+        "Jakub Pilarski"
+      ]
+    },
+    {
+      "id": "HakimiEtAl2026",
+      "authors": [
+        "Nima Hakimi",
+        "Babak A. Farshchian",
+        "Parastoo Mohagheghi"
+      ]
+    },
+    {
+      "id": "vanBonEtAl2026",
+      "authors": [
+        "Jorick van Bon",
+        "Stephan Poelmans",
+        "Yves Wautelet"
+      ]
+    },
+    {
+      "id": "SoltysikPiorunkiewiczEtAl2026",
+      "authors": [
+        "Anna Sołtysik-Piorunkiewicz",
+        "Witold Chmielarz",
+        "Piotr Szulc"
+      ]
+    },
+    {
+      "id": "GraciaAhufingerEtAl2026",
+      "authors": [
+        "Francisco Gracia Ahufinger",
+        "Javier Gutierrez",
+        "Julián Alberto García García"
+      ]
+    },
+    {
+      "id": "HansloTanner2026",
+      "authors": [
+        "Ridewaan Hanslo",
+        "Maureen Tanner"
+      ]
+    },
+    {
+      "id": "BitencourtEtAl2026",
+      "authors": [
+        "Carlos Bitencourt",
+        "Marcelo Augusto Santos Turine",
+        "Vanessa Araujo Borges",
+        "Bruno Magalhães Nogueira"
+      ]
+    },
+    {
+      "id": "HerathAhmadGustavsson2026",
+      "authors": [
+        "Pavithra Herath",
+        "Muhammad Ovais Ahmad",
+        "Tomas Gustavsson"
+      ]
+    },
+    {
+      "id": "TobischEtAl2026",
+      "authors": [
+        "Franziska Tobisch",
+        "Klaus Häuptle",
+        "Florian Matthes"
+      ]
+    }
+  ]
+}
