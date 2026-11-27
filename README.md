@@ -28,7 +28,7 @@ Open [http://yourServerIP:3000](http://yourServerIP:3000) with your browser to s
 
 ## Updating LASD publications
 
-The searchable catalog reads `public/lasd-publications.bib`. For editions with a dedicated DBLP table of contents, download its BibTeX export and merge it into the catalog with:
+The searchable catalog is stored in `data/lasd-publications.bib` and served to the browser by `/api/publications`. For editions with a dedicated DBLP table of contents, download its BibTeX export and merge it into the catalog with:
 
 ```bash
 npm run publications:update -- path/to/dblp-export.bib

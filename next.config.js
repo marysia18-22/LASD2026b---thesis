@@ -7,6 +7,7 @@ const nextConfig = {
         './data/committee.csv',
         './data/chairs.csv',
       ],
+      '/api/publications': ['./data/lasd-publications.bib'],
     },
   },
   webpack: (config) => {

@@ -1,6 +1,6 @@
 # Maintaining the LASD publications catalog
 
-This runbook describes how to find, verify, and add papers from a new LASD edition. The catalog displayed by the site is `public/lasd-publications.bib`; the browser parses it with Citation.js in `sections/Publications.js`.
+This runbook describes how to find, verify, and add papers from a new LASD edition. The catalog is stored in `data/lasd-publications.bib`, served by `/api/publications`, and parsed with Citation.js in `sections/Publications.js`.
 
 ## Find the full set for an edition
 
@@ -42,7 +42,7 @@ Some publisher pages do not offer BibTeX exports. For those papers, create a Bib
 - Compare imported titles and author order to the track's official contents.
 - Check the expected count, duplicate titles, years, proceedings names, pages, DOI links, and paper links.
 - Confirm that revised-selected versions appear as separate citations when they are distinct publications.
-- Inspect `public/lasd-publications.bib` and the Publications section. The search UI uses BibTeX fields for title, authors, year, proceedings, and links.
+- Inspect `data/lasd-publications.bib` and the Publications section. The search UI uses BibTeX fields for title, authors, year, proceedings, and links.
 - Review the resulting diff. The importer writes the catalog directly; keep the source exports and a copy of the previous catalog until the result has been reviewed.
 
 ## Current source coverage
