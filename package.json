@@ -6,7 +6,9 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "publications:update": "node scripts/update-publications.js"
+    "publications:update": "node scripts/update-publications.js",
+    "publications:check-names": "node scripts/check-publication-names.js",
+    "publications:verify-sources": "node scripts/verify-publication-sources.js"
   },
   "dependencies": {
     "@citation-js/core": "^0.9.0",

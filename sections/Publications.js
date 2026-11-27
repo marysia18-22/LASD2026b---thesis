@@ -8,6 +8,13 @@ const normalizeSearchText = (value) => value
   .replace(/[\u0300-\u036f]/g, '')
   .toLocaleLowerCase()
 
+const formatAuthorName = (author) => {
+  if (author.literal) return author.literal
+  return [author.given, author['non-dropping-particle'], author.family, author['dropping-particle']]
+    .filter(Boolean)
+    .join(' ')
+}
+
 const Publications = () => {
   const [entries, setEntries] = useState([])
   const [query, setQuery] = useState('')
@@ -23,7 +30,7 @@ const Publications = () => {
     const terms = normalizeSearchText(query).trim().split(/\s+/).filter(Boolean)
     if (terms.length === 0) return []
     return entries.filter((entry) => {
-      const authors = (entry.author || []).map(({ family, given }) => `${given || ''} ${family || ''}`).join(' ')
+      const authors = (entry.author || []).map(formatAuthorName).join(' ')
       const year = entry.issued?.['date-parts']?.[0]?.[0] || ''
       const haystack = normalizeSearchText(`${entry.title || ''} ${authors} ${year} ${entry['container-title'] || ''}`)
       return terms.every((term) => haystack.includes(term))
@@ -57,7 +64,7 @@ const Publications = () => {
         {filtered.map((entry) => (
           <li key={entry.id} className="mb-3">
             <strong>{entry.title}</strong>
-            <div>{entry.author?.map(({ family, given }) => `${given || ''} ${family || ''}`.trim()).join(', ')} ({entry.issued?.['date-parts']?.[0]?.[0]})</div>
+            <div>{entry.author?.map(formatAuthorName).join(', ')} ({entry.issued?.['date-parts']?.[0]?.[0]})</div>
             <small className="text-muted">{entry['container-title']}</small>
             {entry.URL && <div><a href={entry.URL} target="_blank" rel="noopener noreferrer">Paper / proceedings</a></div>}
           </li>
