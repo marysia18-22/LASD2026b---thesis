@@ -8,6 +8,7 @@ const nextConfig = {
         './data/chairs.csv',
         './certificate/fonts/NotoSans-Regular.ttf',
         './certificate/fonts/NotoSans-Bold.ttf',
+        './node_modules/pdfkit/js/standard-fonts/**/*',
         './public/ais.png',
         './public/ACM_logo.png',
         './public/sig-1.png',
