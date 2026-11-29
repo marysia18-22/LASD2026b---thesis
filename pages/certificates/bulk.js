@@ -1,5 +1,6 @@
 import Head from 'next/head'
 import { useState } from 'react'
+import JSZip from 'jszip'
 import Alert from 'react-bootstrap/Alert'
 import Button from 'react-bootstrap/Button'
 import Container from 'react-bootstrap/Container'
@@ -9,6 +10,7 @@ import { isUsingDevAdminSecret } from '../../certificate/auth'
 export default function BulkCertificatesPage({ edition, memberCount, enabled }) {
   const [secret, setSecret] = useState('')
   const [loading, setLoading] = useState(false)
+  const [progress, setProgress] = useState('')
   const [error, setError] = useState(null)
 
   const title = `${edition?.series || 'LASD'} ${edition?.year || ''}`.trim();
@@ -17,23 +19,60 @@ export default function BulkCertificatesPage({ edition, memberCount, enabled }) 
     event.preventDefault()
     setError(null)
     setLoading(true)
+    setProgress(sample ? 'Generating sample…' : 'Preparing certificates…')
 
     try {
-      const res = await fetch(sample ? '/api/certificates/sample' : '/api/certificates/bulk', {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          Authorization: `Bearer ${secret}`,
-        },
-        body: JSON.stringify({ secret, orientation }),
-      })
+      let blob
+      if (sample) {
+        const res = await fetch('/api/certificates/sample', {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+            Authorization: `Bearer ${secret}`,
+          },
+          body: JSON.stringify({ secret, orientation }),
+        })
 
-      if (!res.ok) {
-        const data = await res.json().catch(() => ({}))
-        throw new Error(data.error || `Request failed (${res.status})`)
+        if (!res.ok) {
+          const data = await res.json().catch(() => ({}))
+          throw new Error(data.error || `Request failed (${res.status})`)
+        }
+        blob = await res.blob()
+      } else {
+        const batchSize = 5
+        const combinedZip = new JSZip()
+        let completed = 0
+
+        for (let offset = 0; offset < memberCount; offset += batchSize) {
+          setProgress(`Generating certificates… ${completed} of ${memberCount}`)
+          const res = await fetch('/api/certificates/bulk', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              Authorization: `Bearer ${secret}`,
+            },
+            body: JSON.stringify({ secret, orientation, offset, limit: batchSize }),
+          })
+
+          if (!res.ok) {
+            const data = await res.json().catch(() => ({}))
+            throw new Error(data.error || `Request failed (${res.status})`)
+          }
+
+          const batchZip = await JSZip.loadAsync(await res.blob())
+          const files = Object.entries(batchZip.files).filter(([, file]) => !file.dir)
+          const contents = await Promise.all(files.map(async ([filename, file]) => [
+            filename,
+            await file.async('uint8array'),
+          ]))
+          contents.forEach(([filename, content]) => combinedZip.file(filename, content))
+          completed += Math.min(batchSize, memberCount - offset)
+        }
+
+        setProgress('Preparing the final ZIP…')
+        blob = await combinedZip.generateAsync({ type: 'blob' })
       }
 
-      const blob = await res.blob()
       const url = URL.createObjectURL(blob)
       const anchor = document.createElement('a')
       anchor.href = url
@@ -41,11 +80,12 @@ export default function BulkCertificatesPage({ edition, memberCount, enabled }) 
         ? `LASD-${edition.year}-PC-sample-${orientation}.pdf`
         : `LASD-${edition.year}-PC-certificates-${orientation}.zip`
       anchor.click()
-      URL.revokeObjectURL(url)
+      setTimeout(() => URL.revokeObjectURL(url), 1000)
     } catch (err) {
       setError(err.message)
     } finally {
       setLoading(false)
+      setProgress('')
     }
   }
 
@@ -123,6 +163,7 @@ export default function BulkCertificatesPage({ edition, memberCount, enabled }) 
             {loading ? 'Generating…' : 'Landscape sample PDF'}
           </Button>
         </div>
+        {loading && <Form.Text className="d-block text-muted mt-2">{progress}</Form.Text>}
         <Form.Text className="d-block text-muted mt-2">
           The sample is generated for the first person in the committee CSV.
         </Form.Text>
