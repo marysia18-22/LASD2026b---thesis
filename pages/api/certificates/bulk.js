@@ -36,17 +36,29 @@ export default async function handler(req, res) {
       return res.status(404).json({ error: 'No committee members found' })
     }
 
+    const offset = Number(req.body?.offset ?? 0)
+    const requestedLimit = Number(req.body?.limit ?? 5)
+    if (!Number.isInteger(offset) || offset < 0 || !Number.isInteger(requestedLimit) || requestedLimit < 1) {
+      return res.status(400).json({ error: 'Invalid certificate batch' })
+    }
+
+    const limit = Math.min(requestedLimit, 5)
+    const batch = members.slice(offset, offset + limit)
+    if (batch.length === 0) {
+      return res.status(400).json({ error: 'Certificate batch is empty' })
+    }
+
     const zip = new JSZip()
     const orientation = req.body?.orientation === 'landscape' ? 'landscape' : 'portrait'
 
-    for (const member of members) {
+    for (const member of batch) {
       const pdf = await renderCertificatePdf(member, edition, orientation)
       const filename = certificateFilename(member, edition).replace('.pdf', `-${orientation}.pdf`)
       zip.file(filename, pdf)
     }
 
     const buffer = await zip.generateAsync({ type: 'nodebuffer' })
-    const zipName = `LASD-${edition.year}-PC-certificates-${orientation}.zip`
+    const zipName = `LASD-${edition.year}-PC-certificates-${orientation}-${offset + 1}-${offset + batch.length}.zip`
 
     res.setHeader('Content-Type', 'application/zip')
     res.setHeader('Content-Disposition', `attachment; filename="${zipName}"`)
