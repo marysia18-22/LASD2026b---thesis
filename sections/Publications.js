@@ -3,10 +3,18 @@ import { Cite } from '@citation-js/core'
 import '@citation-js/plugin-bibtex'
 import Container from 'react-bootstrap/Container'
 
+// for characters that don't decompose with NFD, e.g. ł, ø, đ, ß, æ, œ
+// we need to normalize them to their ASCII equivalents for search purposes
 const normalizeSearchText = (value) => value
   .normalize('NFD')
   .replace(/[\u0300-\u036f]/g, '')
   .toLocaleLowerCase()
+  .replace(/ł/g, 'l')
+  .replace(/ø/g, 'o')
+  .replace(/đ/g, 'd')
+  .replace(/ß/g, 'ss')
+  .replace(/æ/g, 'ae')
+  .replace(/œ/g, 'oe')
 
 const formatAuthorName = (author) => {
   if (author.literal) return author.literal
