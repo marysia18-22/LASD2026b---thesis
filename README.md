@@ -34,7 +34,7 @@ The searchable catalog is stored in `data/lasd-publications.bib` and served to t
 npm run publications:update -- path/to/dblp-export.bib
 ```
 
-The importer keeps conference-paper entries whose proceedings identify LASD, skips proceedings-level entries, merges matching records by normalized title, year, and proceedings, and sorts the catalog by year. For LASD 2021, it can request the DBLP export directly:
+The importer accepts downloaded BibTeX exports for any edition. It keeps conference-paper entries whose proceedings identify LASD, skips proceedings-level entries, merges matching records by normalized title, year, and proceedings, and sorts the catalog by year. The `--dblp` shortcut currently has a direct URL configured only for LASD 2021:
 
 ```bash
 npm run publications:update -- --dblp 2021
@@ -43,6 +43,8 @@ npm run publications:update -- --dblp 2021
 If that request receives a bot-check page, download the BibTeX export in a browser and use the file import command. For editions embedded in larger SAC, FedCSIS, or ISD proceedings, export the LASD track entries specifically; do not import an entire volume because it contains unrelated papers. Review each imported batch before committing the updated catalog.
 
 See [the catalog maintenance runbook](docs/lasd-publications-maintenance.md) for the paper discovery, source verification, and review steps. In particular, `--lasd-track` skips the proceedings-name check; it does not filter whole-volume exports for you.
+
+Run `npm run publications:check-names` for the offline catalog/reference consistency check, or `npm run publications:verify-sources` for a live, author-name-only comparison against linked publication sources. The live checker writes an HTML report to `reports/publication-source-check.html`; see the runbook for what each result means and what it does not verify.
 
 You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
 
@@ -55,14 +57,14 @@ Separate module in `certificate/` (PDF template, fonts, server logic). Data: `da
 
 ### Environment variable: `CERTIFICATE_ADMIN_SECRET`
 
-Password for bulk ZIP export. Optional locally; **required in production** (do not rely on the dev default).
+Password for certificate downloads. The API reads `CERTIFICATE_ADMIN_SECRET` on the server and falls back to the `DEV_ADMIN_SECRET` constant in `certificate/auth.js` when it is unset. The fallback is active in production too, so configure the environment variable for production rather than relying on the fallback.
 
 | Where | How to set |
 |-------|------------|
 | **Local** | Create `.env.local` in the project root: `CERTIFICATE_ADMIN_SECRET=your-secret-here` (file is gitignored). Restart `npm run dev`. |
 | **Netlify** | Site settings → Environment variables → add `CERTIFICATE_ADMIN_SECRET` with a strong value. Redeploy after changing it. |
 
-If unset, the app uses the development default `lasd-dev-admin-secret` (see `certificate/auth.js`).
+Changing the environment variable requires a new deploy. The API route checks the password server-side.
 
 Generate a secret, for example:
 
