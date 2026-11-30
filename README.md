@@ -59,7 +59,7 @@ New publications from future editions should be added to `data/lasd-publications
 
 If the official publication site does not offer a bulk download option, the DBLP site may be used.
 
-See [the catalog maintenance runbook](docs/lasd-publications-maintenance.md) for the paper discovery, source verification, and review steps. 
+See [the catalog maintenance runbook](lasd-publications-maintenance.md) for the paper discovery, source verification, and review steps.
 
 ## Learn More
 

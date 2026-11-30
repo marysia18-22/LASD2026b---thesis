@@ -36,5 +36,8 @@ yarn-error.log*
 # Local Netlify folder
 .netlify
 
+# Generated publication source-check reports
+/reports/
+
 .yarnrc
 /.yarn/
