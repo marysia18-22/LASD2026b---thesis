@@ -26,25 +26,6 @@ npm run dev
 
 Open [http://yourServerIP:3000](http://yourServerIP:3000) with your browser to see the result.
 
-## Updating LASD publications
-
-The searchable catalog is stored in `data/lasd-publications.bib` and served to the browser by `/api/publications`. For editions with a dedicated DBLP table of contents, download its BibTeX export and merge it into the catalog with:
-
-```bash
-npm run publications:update -- path/to/dblp-export.bib
-```
-
-The importer keeps conference-paper entries whose proceedings identify LASD, skips proceedings-level entries, merges matching records by normalized title, year, and proceedings, and sorts the catalog by year. For LASD 2021, it can request the DBLP export directly:
-
-```bash
-npm run publications:update -- --dblp 2021
-```
-
-If that request receives a bot-check page, download the BibTeX export in a browser and use the file import command. For editions embedded in larger SAC, FedCSIS, or ISD proceedings, export the LASD track entries specifically; do not import an entire volume because it contains unrelated papers. Review each imported batch before committing the updated catalog.
-
-See [the catalog maintenance runbook](docs/lasd-publications-maintenance.md) for the paper discovery, source verification, and review steps. In particular, `--lasd-track` skips the proceedings-name check; it does not filter whole-volume exports for you.
-
-You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
 
 ## Program Committee certificates
 
@@ -59,16 +40,26 @@ Password for bulk ZIP export. Optional locally; **required in production** (do n
 
 | Where | How to set |
 |-------|------------|
-| **Local** | Create `.env.local` in the project root: `CERTIFICATE_ADMIN_SECRET=your-secret-here` (file is gitignored). Restart `npm run dev`. |
-| **Netlify** | Site settings → Environment variables → add `CERTIFICATE_ADMIN_SECRET` with a strong value. Redeploy after changing it. |
+| **Local** | Set the `DEV_ADMIN_SECRET` in `/certificate/auth.js` to test the function locally; or create `.env.local` in the project root: `CERTIFICATE_ADMIN_SECRET=your-secret-here` (file is gitignored). Restart `npm run dev`. |
+| **Netlify** | Project configuration → Environment variables → Add a variable → Add a single variable: `CERTIFICATE_ADMIN_SECRET` with a strong value. Redeploy after changing it. |
 
-If unset, the app uses the development default `lasd-dev-admin-secret` (see `certificate/auth.js`).
+If unset, the app uses the development default `DEV_ADMIN_SECRET` (see `certificate/auth.js`).
 
 Generate a secret, for example:
 
 ```bash
 openssl rand -hex 32
 ```
+
+## Updating LASD publications
+
+The searchable catalog is stored in `data/lasd-publications.bib` and served to the browser by `/api/publications`. 
+
+New publications from future editions should be added to `data/lasd-publications.bib` to be searable on the site.
+
+If the official publication site does not offer a bulk download option, the DBLP site may be used.
+
+See [the catalog maintenance runbook](docs/lasd-publications-maintenance.md) for the paper discovery, source verification, and review steps. 
 
 ## Learn More
 
