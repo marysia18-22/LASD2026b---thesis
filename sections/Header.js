@@ -43,7 +43,7 @@ const Header = ({ edition }) => {
           <h4 className='text-center h5 pb-3'>{venue.city}, {venue.country}</h4>
           {related && (
 	          <h4 className='text-center h5'>
-		        <span className='badge bg-warning p-2 m-3'><a className='u' href={related.website}>{related.title}</a>,{' '}{formatDateRange(related.start_date, related.end_date)},{' '}{related.city}, {related.country}</span>
+		        <span className='badge bg-warning p-2 m-3'><a className='u' href={related.website}>{related.title}</a>,{' '}{formatDateRange(related.dates.start, related.dates.end)},{' '}{related.city}, {related.country}</span>
 	          </h4>
           )}
         </div>
