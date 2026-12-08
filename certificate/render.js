@@ -4,7 +4,7 @@ import './fonts'
 import CertificateDocument from './CertificateDocument'
 import { buildCertificateViewModel } from './data'
 
-export async function renderCertificatePdf(member, edition, orientation = 'portrait') {
-  const data = buildCertificateViewModel(member, edition, orientation)
+export async function renderCertificatePdf(member, edition, orientation = 'portrait', signatureImages = []) {
+  const data = buildCertificateViewModel(member, edition, orientation, signatureImages)
   return renderToBuffer(<CertificateDocument data={data} />)
 }

@@ -49,7 +49,7 @@ export function certificateFilename(member, edition) {
   return `${edition.series}-${edition.year}-PC-${slug}.pdf`
 }
 
-export function buildCertificateViewModel(member, edition, orientation = 'portrait') {
+export function buildCertificateViewModel(member, edition, orientation = 'portrait', signatureImages = []) {
   const cert = edition.certificate
   const displayName = `${member.firstName} ${member.lastName}`
   const logoUrls = resolveLogos(cert, edition)
@@ -58,7 +58,7 @@ export function buildCertificateViewModel(member, edition, orientation = 'portra
   const signatories = chairs.map((chair, index) => ({
     name: `${chair.firstName} ${chair.lastName}`,
     title: 'Track Chair',
-    signatureImage: cert.signatories?.[index]?.signatureImage,
+    signatureImage: signatureImages[index],
   }))
 
   return {
@@ -75,7 +75,7 @@ export function buildCertificateViewModel(member, edition, orientation = 'portra
       .filter((signatory) => signatory.signatureImage)
       .map((signatory) => ({
         ...signatory,
-        signatureImage: publicLogoPath(signatory.signatureImage),
+        signatureImage: signatory.signatureImage,
       })),
     logoPaths: logoUrls.map(publicLogoPath),
   }
