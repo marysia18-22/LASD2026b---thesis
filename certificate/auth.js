@@ -1,7 +1,11 @@
 const DEV_ADMIN_SECRET = '2026_pdf'
 
 export function getAdminSecret() {
-  return process.env.CERTIFICATE_ADMIN_SECRET || DEV_ADMIN_SECRET
+  if (process.env.CERTIFICATE_ADMIN_SECRET) {
+    return process.env.CERTIFICATE_ADMIN_SECRET
+  }
+
+  return process.env.NODE_ENV === 'development' ? DEV_ADMIN_SECRET : null
 }
 
 export function isAuthorizedAdmin(req) {
@@ -18,5 +22,5 @@ export function isAuthorizedAdmin(req) {
 }
 
 export function isUsingDevAdminSecret() {
-  return !process.env.CERTIFICATE_ADMIN_SECRET
+  return process.env.NODE_ENV === 'development' && !process.env.CERTIFICATE_ADMIN_SECRET
 }
