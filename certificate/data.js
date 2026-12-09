@@ -17,7 +17,8 @@ function resolveLogos(cert, edition) {
 }
 
 export function loadEdition() {
-  return readJson(EDITION_PATH)
+  const data = readJson(EDITION_PATH)
+  return data.editions[0]
 }
 
 export function loadCommitteeMembers() {
