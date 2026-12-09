@@ -1,7 +1,6 @@
 import Container from 'react-bootstrap/Container'
 import Image from 'react-bootstrap/Image'
 import Jumbotron from 'react-bootstrap/Jumbotron'
-import { conferences } from './PastConferences'
 
 const formatDateRange = (start, end) => {
   const startDate = new Date(`${start}T00:00:00`)
@@ -25,10 +24,9 @@ const formatDateRange = (start, end) => {
 
 const Header = ({ edition }) => {
   const { branding, host, venue, dates } = edition
-  const related = conferences[0]
 
   return (
-  <Jumbotron className='px-2 pt-5 mb-0' style={{backgroundColor: branding.backgroundColor }}>
+  <Jumbotron className='px-2 pt-5 mb-0 page-container'>
     <a className='target' id='home'/>
     <Container className="px-0 py-1">
       <div className="row align-items-center">
@@ -41,11 +39,6 @@ const Header = ({ edition }) => {
           <h3 className='text-center h4 pb-3'><small>at the {host.fullName}</small></h3>
           <h4 className='text-center h5'>{formatDateRange(dates.start, dates.end)}</h4>
           <h4 className='text-center h5 pb-3'>{venue.city}, {venue.country}</h4>
-          {related && (
-	          <h4 className='text-center h5'>
-		        <span className='badge bg-warning p-2 m-3'><a className='u' href={related.website}>{related.title}</a>,{' '}{formatDateRange(related.dates.start, related.dates.end)},{' '}{related.city}, {related.country}</span>
-	          </h4>
-          )}
         </div>
       </div>
     </Container>
@@ -54,3 +47,9 @@ const Header = ({ edition }) => {
 }
 
 export default Header
+
+/*
+	  <h4 className='text-center h5'>
+		<span className='badge bg-warning p-2 m-3'><a className='u' href='https://y2026.lasd.pl/'>LASD@SAC'26</a>, March 23-27, Thessaloniki, Greece</span>
+	  </h4>
+*/

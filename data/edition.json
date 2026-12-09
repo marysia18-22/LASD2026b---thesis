@@ -1,82 +1,173 @@
 {
-  "year": 2026,
-  "series": "LASD",
-  "seriesFullName": "Lean and Agile Software Development",
+  "editions": [
+    {
+      "year": 2026,
+      "series": "LASD",
+      "seriesFullName": "Lean and Agile Software Development",
 
-  "branding": {
-    "logo": "/ais.png",
-    "heroImage": "/Prague.jpg",
-    "heroImageAlt": "Prague",
-    "backgroundColor": "#f0f0f5"
-  },
+      "branding": {
+      "logo": "/ais.png",
+      "heroImage": "/Prague.jpg",
+      "heroImageAlt": "Prague"
+      },
 
-  "host": {
-    "name": "ISD",
-    "fullName": "34th International Conference on Information Systems Development",
-    "url": "https://isd2026.ksi.fit.cvut.cz/"
-  },
+      "host": {
+      "name": "ISD",
+      "fullName": "34th International Conference on Information Systems Development",
+      "url": "https://isd2026.ksi.fit.cvut.cz/"
+      },
 
-  "venue": {
-    "city": "Prague",
-    "country": "Czechia"
-  },
+      "venue": {
+        "city": "Prague",
+        "country": "Czechia"
+      },
 
-  "dates": {
-    "start": "2026-09-02",
-    "end": "2026-09-04"
-  },
+      "dates": {
+        "start": "2026-09-02",
+        "end": "2026-09-04"
+      },
 
-  "links": {
-    "submissionPortal": "https://easychair.org/conferences/?conf=isd2026",
-    "paperTemplate": "https://isd2026.ksi.fit.cvut.cz/submission/"
-  },
+      "links": {
+        "submissionPortal": "https://easychair.org/conferences/?conf=isd2026",
+        "paperTemplate": "https://isd2026.ksi.fit.cvut.cz/submission/"
+      },
 
-  "importantDates": [
-    { "date": "2026-03-31", "label": "Paper/Poster Submission", "tentative": false },
-    { "date": "2026-06-01", "label": "Reviews Due Date", "tentative": false },
-    { "date": "2026-06-09", "label": "Author Notification", "tentative": true },
-    { "date": "2026-06-30", "label": "Camera-Ready Papers/Posters and Author Registration", "tentative": false }
-  ],
+      "importantDates": [
+        { "date": "2026-03-31", "label": "Paper/Poster Submission", "tentative": false },
+        { "date": "2026-06-01", "label": "Reviews Due Date", "tentative": false },
+        { "date": "2026-06-09", "label": "Author Notification", "tentative": true },
+        {"date": "2026-06-30", "label": "Camera-Ready Papers/Posters and Author Registration", "tentative": false }
+      ],
 
-  "program": {
-    "status": "tba"
-  },
+      "program": {
+        "status": "tba"
+      },
 
-  "pastConferences": {
-    "thessaloniki2026": "/PastConferences/Thessaloniki2026.jpg",
-    "belgrade2025": "/PastConferences/Belgrade2025.jpg",
-    "sopot2024": "/PastConferences/Sopot2024.jpg",
-    "avila2024": "/PastConferences/Avila2024.jpg",
-    "tallinn2023": "/PastConferences/Talin2023.jpg",
-    "virtual": "/PastConferences/Virtual.jpg",
-    "leipzig2019": "/PastConferences/Leipzig2019.jpg",
-    "poznan2018": "/PastConferences/Poznan2018.jpg",
-    "prague2017" : "/PastConferences/Prague2017.jpg"
-  },
+      "certificate": {
+        "enabled": true,
+        "title": "Certificate of Appreciation",
+        "intro": "Presented to",
+        "body": "In recognition of your valuable service as a member of the Program Committee for the LASD track at the 34th International Conference on Information Systems Development, held in Prague, Czechia, September 2–4, 2026.",
+        "signatories": [
+          { "signatureImage": "/sig-1.png" },
+          { "signatureImage": "/sig-1.png" },
+          { "signatureImage": null }
+        ]
+      },
 
-  "certificate": {
-    "enabled": true,
-    "title": "Certificate of Appreciation",
-    "intro": "Presented to",
-    "body": "In recognition of your valuable service as a member of the Program Committee for the LASD track at the 34th International Conference on Information Systems Development, held in Prague, Czechia, September 2–4, 2026.",
-    "signatories": [
-      { "signatureImage": "/sig-1.png" },
-      { "signatureImage": "/sig-1.png" },
-      { "signatureImage": null }
-    ]
-  },
+      "navigation": [
+        { "id": "home", "label": "Home" },
+        { "id": "about", "label": "About" },
+        { "id": "motivation", "label": "Motivation" },
+        { "id": "topics", "label": "Topics" },
+        { "id": "submissions", "label": "Submissions" },
+        { "id": "dates", "label": "Dates" },
+        { "id": "program", "label": "Program" },
+        { "id": "chairs", "label": "Chairs" },
+        { "id": "committee", "label": "Committee" },
+        { "id": "publications", "label": "Publications" },
+        { "id": "conferences", "label": "History" }
+      ]
+    },
 
-  "navigation": [
-    { "id": "home", "label": "Home" },
-    { "id": "about", "label": "About" },
-    { "id": "motivation", "label": "Motivation" },
-    { "id": "topics", "label": "Topics" },
-    { "id": "submissions", "label": "Submissions" },
-    { "id": "dates", "label": "Dates" },
-    { "id": "program", "label": "Program" },
-    { "id": "chairs", "label": "Chairs" },
-    { "id": "committee", "label": "Committee" },
-    { "id": "publications", "label": "Publications" },
-    { "id": "conferences", "label": "History" }
+    {
+      "series": "LASD",
+      "host": "SAC",
+      "year": 2026,
+      "location": "Thessaloniki",
+      "image": "/PastConferences/Thessaloniki2026.jpg",
+      "website": "https://y2026.lasd.pl",
+      "proceedings": "https://dl.acm.org/doi/proceedings/10.1145/3748522#heading19"
+    },
+    {
+      "series": "LASD",
+      "host": "ISD",
+      "year": 2025,
+      "location": "Belgrade",
+      "image": "/PastConferences/Belgrade2025.jpg",
+      "website": "https://y2025.lasd.pl",
+      "proceedings": "https://aisel.aisnet.org/isd2014/proceedings2025/agile/"
+    },
+    {
+      "series": "LASD",
+      "host": "ISD",
+      "year": 2024,
+      "location": "Sopot",
+      "image": "/PastConferences/Sopot2024.jpg",
+      "website": "https://y2024b.lasd.pl",
+      "proceedings": "https://aisel.aisnet.org/isd2014/proceedings2024/agile/"
+    },
+    {
+      "series": "LASD",
+      "host": "SAC",
+      "year": 2024,
+      "location": "Avila",
+      "image": "/PastConferences/Avila2024.jpg",
+      "website": "https://y2024.lasd.pl",
+      "proceedings": "https://dl.acm.org/doi/proceedings/10.1145/3605098#heading18"
+    },
+    {
+      "series": "LASD",
+      "host": "SAC",
+      "year": 2023,
+      "location": "Tallinn",
+      "image": "/PastConferences/Talin2023.jpg",
+      "website": "https://y2023.lasd.pl",
+      "proceedings": "https://dl.acm.org/doi/proceedings/10.1145/3555776#heading21"
+    },
+    {
+      "series": "LASD",
+      "host": null,
+      "year": 2022,
+      "location": "Virtual Event",
+      "image": "/PastConferences/Virtual.jpg",
+      "website": "https://y2022.lasd.pl",
+      "proceedings": "https://link.springer.com/book/10.1007/978-3-030-94238-0"
+    },
+    {
+      "series": "LASD",
+      "host": null,
+      "year": 2021,
+      "location": "Virtual Event",
+      "image": "/PastConferences/Virtual.jpg",
+      "website": "https://y2021.lasd.pl",
+      "proceedings": "https://link.springer.com/book/10.1007/978-3-030-67084-9"
+    },
+    {
+      "series": "LASD",
+      "host": "FedCSIS",
+      "year": 2020,
+      "location": "Virtual Event",
+      "image": "/PastConferences/Virtual.jpg",
+      "website": "https://www.fedcsis.org/2020/lasd",
+      "proceedings": "https://annals-csis.org/Volume_21/#H4LASD"
+    },
+    {
+      "series": "LASD",
+      "host": "FedCSIS",
+      "year": 2019,
+      "location": "Leipzig",
+      "image": "/PastConferences/Leipzig2019.jpg",
+      "website": "https://www.fedcsis.org/2019/lasd",
+      "proceedings": "https://annals-csis.org/Volume_18/#H4LASD"
+    },
+    {
+      "series": "LASD",
+      "host": "FedCSIS",
+      "year": 2018,
+      "location": "Poznań",
+      "image": "/PastConferences/Poznan2018.jpg",
+      "website": "https://2018.fedcsis.org/",
+      "proceedings": "https://annals-csis.org/Volume_15/#H4LASD"
+    },
+    {
+      "series": "LASD",
+      "host": "FedCSIS",
+      "year": 2017,
+      "location": "Prague",
+      "image": "/PastConferences/Prague2017.jpg",
+      "website": "https://www.fedcsis.org/2017/lasd",
+      "proceedings": "https://annals-csis.org/Volume_11/#H4LASD"
+    }
   ]
 }
