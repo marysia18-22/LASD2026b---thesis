@@ -1,6 +1,7 @@
 import Button from 'react-bootstrap/Button'
 import Container from 'react-bootstrap/Container'
 import Row from 'react-bootstrap/Row'
+import Publications from './Publications'
 
 const Submissions = ({edition}) => {
   const { links } = edition
@@ -18,7 +19,10 @@ const Submissions = ({edition}) => {
     <p>
       Each submission will be reviewed by at least three program committee members. To facilitate the double-blind reviewing, authors are kindly requested to provide the paper WITHOUT any reference to any of the authors, including the authors' personal details, the acknowledgments section of the paper and any other reference that may disclose the authors' identity.
     </p>
-
+    <p>
+      Authors are kindly requested to consult the papers published in previous editions of LASD and to discuss all relevant ones in the related work section of their submission, making clear how their contribution relates to this prior work. To facilitate this, we provide a search tool below that allows searching the papers from previous editions by title, author, year, or proceedings.
+    </p>
+    <Publications />
 
   </Container>
   )
