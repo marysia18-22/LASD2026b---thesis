@@ -39,10 +39,6 @@
         {"date": "2026-06-30", "label": "Camera-Ready Papers/Posters and Author Registration", "tentative": false }
       ],
 
-      "program": {
-        "status": "tba"
-      },
-
       "certificate": {
         "enabled": true,
         "title": "Certificate of Appreciation",

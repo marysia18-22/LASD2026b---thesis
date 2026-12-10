@@ -2,15 +2,13 @@ import Container from 'react-bootstrap/Container'
 
 
 
-const Program = ({program}) => (
+const Program = () => (
     <Container className="bg-white section p-4 my-5 rounded">
       <a className='target' id='program'/>
       <h2 className='display-4 anchor mb-3'>Program</h2>
-      {program.status === 'tba' ? (
-      <p>TBA...</p>
-    ) : (
-      <p>Program published.</p>
-    )}
+      <p>
+        TBA...
+      </p>
     </Container>
 )
 

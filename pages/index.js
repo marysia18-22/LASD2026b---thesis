@@ -31,7 +31,7 @@ export default function Home({ edition, pastEditions, chairs, committee }) {
       <Topics />
       <Submissions edition={edition}/>
       <ImportantDates dates={edition.importantDates}/>
-      <Program program={edition.program}/>
+      <Program />
       <Chairs people={chairs} />
       <Committee people={committee} />
       <Publications />
