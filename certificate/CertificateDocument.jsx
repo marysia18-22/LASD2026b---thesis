@@ -245,11 +245,14 @@ const STYLES = {
   landscape: createStyles(METRICS.landscape),
 }
 
+const PORTRAIT_BODY =
+  'In recognition of your valuable service\nas a member of the Program Committee\nfor the LASD track at the 34th International Conference\non Information Systems Development,\nheld in Prague, Czechia, September 2–4, 2026.'
 
 const CertificateDocument = ({ data }) => {
   const orientation = data.orientation === 'landscape' ? 'landscape' : 'portrait'
   const styles = STYLES[orientation]
   const m = METRICS[orientation]
+  const bodyText = orientation === 'portrait' ? PORTRAIT_BODY : data.body
   // Shrink long names so they stay on one line (~0.6em per bold character)
   const nameLen = (data.displayName || '').length || 1
   const nameSize = Math.min(m.name, m.nameMaxW / (nameLen * 0.6))
@@ -294,7 +297,7 @@ const CertificateDocument = ({ data }) => {
               <Text style={[styles.name, { fontSize: nameSize }]}>
                 {data.displayName}
               </Text>
-              <Text style={styles.body}>{data.body}</Text>
+              <Text style={styles.body}>{bodyText}</Text>
             </View>
 
             {/* 5 · Track chairs */}
