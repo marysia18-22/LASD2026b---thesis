@@ -1,7 +1,6 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Cite } from '@citation-js/core'
 import '@citation-js/plugin-bibtex'
-import Container from 'react-bootstrap/Container'
 
 // for characters that don't decompose with NFD, e.g. ł, ø, đ, ß, æ, œ
 // we need to normalize them to their ASCII equivalents for search purposes
@@ -50,11 +49,7 @@ const Publications = () => {
   }, [entries, query])
 
   return (
-    <Container fluid="md" className="section bg-white p-4 my-5 rounded">
-      <a className="target" id="publications" />
-      <h2 className="display-4 anchor mb-3">Publications</h2>
-      <p>Search LASD papers by title, author, year, or proceedings. </p>
-      {/* <p className="text-muted"><small>Records are compiled from DBLP and publisher proceedings pages. Search includes papers published in LASD proceedings and tracks; revised versions published in a later volume appear as separate citations.</small></p> */}
+    <div className="mt-3">
       <label className="sr-only" htmlFor="publication-search">Search publications</label>
       <input
         id="publication-search"
@@ -78,7 +73,7 @@ const Publications = () => {
           </li>
         ))}
       </ul>
-    </Container>
+    </div>
   )
 }
 

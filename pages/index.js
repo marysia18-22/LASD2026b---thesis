@@ -9,7 +9,6 @@ import ImportantDates from '../sections/ImportantDates'
 import Motivation from '../sections/Motivation'
 import PastConferences from '../sections/PastConferences'
 import Program from '../sections/Program'
-import Publications from '../sections/Publications'
 import Submissions from '../sections/Submissions'
 import Topics from '../sections/Topics'
 
@@ -34,7 +33,6 @@ export default function Home({ edition, pastEditions, chairs, committee }) {
       <Program program={edition.program}/>
       <Chairs people={chairs} />
       <Committee people={committee} />
-      <Publications />
       <PastConferences pastEditions={pastEditions}/>
     </Container>
   )
