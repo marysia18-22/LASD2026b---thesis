@@ -60,12 +60,6 @@ Password for certificate downloads. The API reads `CERTIFICATE_ADMIN_SECRET` on 
 
 If unset, the development server uses `DEV_ADMIN_SECRET`; production API access is denied.
 
-Generate a secret, for example:
-
-```bash
-openssl rand -hex 32
-```
-
 ## Updating LASD publications
 
 The searchable catalog is stored in `data/lasd-publications.bib` and served to the browser by `/api/publications`. 
