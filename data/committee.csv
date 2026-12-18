@@ -1,4 +1,5 @@
-lastName,firstName,country,affiliation
+lastName,firstName,country,univ
+Ahmad,Muhammad Ovais,Sweden,Karlstad University
 Bagnato,Alessandra,France,Softeam
 Barata,João,Portugal,University of Coimbra
 Behutiye,Woubshet,Finland,University of Oulu
@@ -37,7 +38,7 @@ Marek,Krzysztof,Poland,Warsaw University of Technology
 Maślankowski,Jacek,Poland,University of Gdańsk
 Melegati,Jorge,Portugal,University of Porto
 Miler,Jakub,Poland,Gdansk University of Technology
-Mishra,Alok,Turkey,Atilim University
+Mishra,Alok,Norway,Norwegian University of Science and Technology
 Moalagh,Morteza,Norway,Norwegian University of Science and Technology
 Mohapatra,Durga Prasad,India,"NIT, Rourkela"
 Morales Trujillo,Miguel Ehécatl,New Zealand,University of Canterbury
@@ -51,6 +52,7 @@ Obwegeser,Nikolaus,Switzerland,Bern University of Applied Sciences
 Ochodek,Mirosław,Poland,Poznan University of Technology
 Özcan Top,Özden,Turkey,Middle East Technical University
 Ozkan,Necmettin,Turkey,Gebze Technical University
+Panigrahi,Rasmita,India,Giet University
 Pereira,Rui Humberto,Portugal,ISCAP/IPP
 Perkusich,Mirko,Brazil,VIRTUS
 Pohl,Matthias,Germany,Otto-von-Guericke-Universität Magdeburg
@@ -75,6 +77,7 @@ Staegemann,Daniel,Germany,Otto-von-Guericke University Magdeburg
 Swacha,Jakub,Poland,University of Szczecin
 Taweel,Adel,United Kingdom,King’s College London/Birzeit University
 Theobald,Sven,Germany,Fraunhofer IESE
+Thomaschewski,Jörg,Germany,University of Applied Sciences Emden/Leer
 Tobisch,Franziska,Germany,TUM
 Tsilionis,Konstantinos,Netherlands,Eindhoven University of Technology
 Tuncel,Doruk,Germany,Siemens AG
